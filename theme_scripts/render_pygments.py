@@ -2,7 +2,7 @@ import argparse
 from pathlib import Path
 import re
 
-from pygments.formatters import HtmlFormatter
+from pygments.formatters.html import HtmlFormatter
 
 LIGHT_THEME = "friendly"
 DARK_THEME = "nord-darker"
