@@ -48,7 +48,7 @@ LINKS = (
 SOCIAL = (
     ("github", "https://github.com/albertodonato"),
     ("linkedin", "https://www.linkedin.com/in/albertodonato"),
-    ("mastodon", "https://hackyderm.io/@ack"),
+    ("mastodon", "https://hachyderm.io/@ack"),
 )
 
 DIRECT_TEMPLATES = ("index", "categories", "tags", "authors", "archives")
