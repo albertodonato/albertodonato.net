@@ -61,7 +61,7 @@ commands = [ [ "pre-commit", "run", "--all-files" ] ]
 
 [tool.tox.env.publish]
 commands = [
-  [ "pelican", "content/", "--settings", "publishconf.py", { replace = "posargs", default = [], extend = true } ]
+  [ "pelican", "content/", "--settings", "publishconf.py", { replace = "posargs", default = [], extend = true } ],
 ]
 
 [tool.tox.env.render-pygments]
@@ -70,7 +70,7 @@ commands = [ [ "render-pygments", "theme/static/assets/pygments-light.css", "the
 
 [tool.tox.env.serve]
 commands = [
-  [ "pelican", "content/", "--autoreload", "--listen", { replace = "posargs", default = [], extend = true } ]
+  [ "pelican", "content/", "--autoreload", "--listen", { replace = "posargs", default = [], extend = true } ],
 ]
 
 [tool.tox.env_run_base]
